@@ -1,37 +1,40 @@
-<h1 align="center">Hi 👋, I'm Huyen Tram</h1>
-<p align="center"><strong>Data Science & Business Analytics Student</strong><br>Data Analytics · Business Intelligence · Process Improvement</p>
-<p align="center"><a href="https://htram256.github.io/">🌐 Visit my portfolio</a></p>
+<div align="center">
 
-## About Me
+<img width="100%" alt="Huyen Tram — Data Science & Business Analytics" src="https://capsule-render.vercel.app/api?type=rect&color=0:102b50,100:2563eb&height=180&section=header&text=HUYEN%20TRAM&fontSize=46&fontColor=ffffff&desc=Data%20Science%20%26%20Business%20Analytics&descSize=18&descAlignY=72" />
 
-I'm a final-year student at the University of Economics – The University of Danang. I enjoy turning data into practical business insights, developing dashboards and improving business processes. My academic projects span retail analytics, ERP operations and business process modeling.
+### Turning data into business value
 
-## Technical Skills
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://htram256.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-htram256-102B50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/htram256)
 
-| Area | Tools & methods |
-| --- | --- |
-| Data analysis | Python, Pandas, SQL, Excel, EDA |
-| Visualization | Tableau, Looker Studio, D3.js |
-| Business analysis | BPMN, KPI reporting, root-cause analysis |
-| Operations | Odoo ERP, inventory, procurement |
+</div>
 
-## Featured Projects
+## 👋 About me
 
-| Project | Focus |
-| --- | --- |
-| [Pawsy Retail & Seasonal Analytics](https://htram256.github.io/#projects) | Seasonal demand analysis and Tableau dashboards |
-| [MWG Business Process Optimization](https://htram256.github.io/#projects) | Team leader · BPMN and workflow redesign |
-| [Pawsy Integrated E-Logistics & ERP](https://htram256.github.io/#projects) | Team leader · Odoo procurement and inventory workflows |
+I'm a final-year **Data Science & Business Analytics** student at the University of Economics – The University of Danang. I enjoy connecting analytical methods with business questions, developing dashboards, and improving operational processes through data-driven recommendations.
 
-### Project evidence
+- **Interests:** Data Analytics, Business Intelligence, Data Science and Business Analysis
+- **Focus:** Data preparation, KPI reporting, visualization and process improvement
+- **Location:** Da Nang, Vietnam
 
-[Seasonal dashboards](https://htram256.github.io/pawsy-seasonal-long.png) · [Short-term analysis](https://htram256.github.io/pawsy-seasonal-short.png) · [MWG BPMN](https://htram256.github.io/mwg-to-be.png)
+## 🛠️ Languages & tools
 
-## More Projects
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-245B91?style=for-the-badge&logo=tableau&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-F68E48?style=for-the-badge&logo=d3dotjs&logoColor=white) ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white) ![BPMN](https://img.shields.io/badge/BPMN-2563EB?style=for-the-badge)
 
-- [NYC Taxi Data Lakehouse](https://github.com/htram256/nyc-taxi-data-lakehouse)
-- [Data Visualization with D3.js](https://github.com/htram256/huyentram.github.io)
+## 📊 Featured work
+
+<table>
+<tr><td width="45%"><a href="https://htram256.github.io/pawsy-seasonal-long.png"><img alt="Pawsy seasonal dashboard" src="https://htram256.github.io/pawsy-seasonal-long.png" width="100%"/></a></td><td><strong>Pawsy Retail & Seasonal Analytics</strong><br>Business Intelligence · Python · Tableau<br><br>Seasonal demand analysis and interactive dashboards to support retail planning.<br><a href="https://htram256.github.io/#projects">Case study ↗</a> · <a href="https://htram256.github.io/pawsy-seasonal-short.png">Short-term dashboard ↗</a></td></tr>
+<tr><td><a href="https://htram256.github.io/mwg-to-be.png"><img alt="MWG BPMN workflow" src="https://htram256.github.io/mwg-to-be.png" width="100%"/></a></td><td><strong>MWG Business Process Optimization</strong><br>Team leader · BPMN · Process improvement<br><br>Analyzed process bottlenecks and proposed an improved workflow.<br><a href="https://htram256.github.io/#projects">Case study ↗</a></td></tr>
+<tr><td colspan="2"><strong>Pawsy Integrated E-Logistics & ERP</strong> — Team leader · Odoo · procurement and inventory workflows. <a href="https://htram256.github.io/#projects">Case study ↗</a></td></tr>
+<tr><td colspan="2"><strong><a href="https://github.com/htram256/nyc-taxi-data-lakehouse">NYC Taxi Data Lakehouse</a></strong> — Data Engineering · Python</td></tr>
+<tr><td colspan="2"><strong><a href="https://github.com/htram256/huyentram.github.io">Data Visualization with D3.js</a></strong> — Interactive data visualization</td></tr>
+</table>
+
+## 📈 GitHub activity
+
+<div align="center">
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=htram256&theme=default&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" width="90%"/>
+</div>
 
 ---
-
-Open to learning, collaboration and internship opportunities in analytics and business operations.
+<div align="center">Open to learning, collaboration and opportunities in analytics.<br><a href="https://htram256.github.io/">Explore my full portfolio ↗</a></div>
