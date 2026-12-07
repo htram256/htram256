@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="Huyen Tram — Data Science & Business Analytics" src="https://capsule-render.vercel.app/api?type=rect&color=0:102b50,100:2563eb&height=180&section=header&text=HUYEN%20TRAM&fontSize=46&fontColor=ffffff&desc=Data%20Science%20%26%20Business%20Analytics&descSize=18&descAlignY=72" />
+<h1>Hi there, I’m Huyen Tram 👋</h1>
+
+<img alt="Data Science and Business Analytics" src="https://img.shields.io/badge/DATA%20SCIENCE-BUSINESS%20ANALYTICS-2563EB?style=for-the-badge" />
 
 ### Turning data into business value
 
