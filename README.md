@@ -6,7 +6,7 @@
 
 **Data Science & Business Analytics student · Da Nang, Vietnam 🇻🇳**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huy%E1%BB%81n-tr%C3%A2m-12a170238/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huy%E1%BB%81n-tr%C3%A2m-12a170238/) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/a.mieert.hyeon) [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tramnguyen.25062005@gmail.com)
 
 </div>
 
