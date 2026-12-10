@@ -26,6 +26,7 @@ I'm a final-year **Data Science & Business Analytics** student at the University
 ## 📂 Selected projects
 
 <table>
+<tr><td width="42%"><a href="https://github.com/htram256/hr-attrition-analytics"><img src="https://github.com/htram256/hr-attrition-analytics/blob/main/screenshots/01-workforce-overview.png?raw=true" alt="HR attrition analytics dashboard" width="100%"/></a></td><td><strong><a href="https://github.com/htram256/hr-attrition-analytics">👥 HR Analytics — Employee Attrition</a></strong><br><br><b>Tools:</b> SQL Server · Python · Power BI</td></tr>
 <tr><td width="42%"><a href="https://github.com/htram256/pawsy-retail-analytics"><img src="https://github.com/htram256/pawsy-retail-analytics/blob/main/screenshots/01-overview.png?raw=true" alt="Pawsy retail analysis" width="100%"/></a></td><td><strong><a href="https://github.com/htram256/pawsy-retail-analytics">🐾 Pawsy — Retail Business Intelligence</a></strong><br><br><b>Tools:</b> Python · Pandas · Tableau</td></tr>
 <tr><td width="42%"><a href="https://github.com/htram256/nyc-taxi-data-lakehouse"><img src="https://github.com/htram256/nyc-taxi-data-lakehouse/blob/main/docs/taxi-cover.svg?raw=true" alt="NYC Taxi illustrated project cover" width="100%"/></a></td><td><strong><a href="https://github.com/htram256/nyc-taxi-data-lakehouse">🚕 NYC Taxi — Urban Transportation Analytics</a></strong><br><br><b>Tools:</b> Python · Google Cloud · BigQuery · Looker Studio</td></tr>
 </table>
